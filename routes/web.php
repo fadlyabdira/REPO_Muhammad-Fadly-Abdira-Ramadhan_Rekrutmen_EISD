@@ -252,3 +252,8 @@ Route::middleware(['auth'])
         Route::get('/chat/provider/{provider}', [ChatController::class, 'start'])
             ->name('chat.start');
     });
+
+    // Endpoint API untuk praktikum deployment
+Route::get('/api/services', function () {
+    return \App\Models\Service::all();
+});

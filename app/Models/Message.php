@@ -6,7 +6,7 @@ use Illuminate\Database\Eloquent\Model;
 
 class Message extends Model
 {
-    protected $fillable = [
+   protected $fillable  = [
         'conversation_id',
         'sender_id',
         'isi_pesan',
